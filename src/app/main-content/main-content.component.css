@@ -1,0 +1,157 @@
+.div1
+{
+    background-color:antiquewhite;
+    height:450px;
+    width:350px;
+    border-radius:20px;
+    font-size:20px;
+    margin-top:20px;
+    margin-left:20px;
+}
+label
+{
+    display:block;
+    position:relative;
+    left:35px;
+    top:25px;
+    color:brown
+}
+input,select
+{
+    display:block;
+    width:250px;
+    height:20px;
+    position:relative;
+    left:35px;
+    top:25px;
+    margin:10px 0px;
+}
+select
+{
+    height:30px;
+}
+button
+{
+    position: relative;
+    top:35px;
+    left:100px;
+    width:120px;
+    height:30px;
+    font-size:20px;
+}
+
+button a
+{
+    display: block;
+    text-decoration: none;
+    color:brown;
+}
+button:hover
+{
+    background-color:bisque;
+    color:chocolate
+}
+.div2
+{
+    width:650px;
+    font-size:20px;
+    padding-top:80px;
+    padding-left:30px;
+    box-sizing:border-box;
+    color:indianred;
+}
+.househelp
+{
+   height:330px;
+   width:100%;
+   /* background-color:antiquewhite; */
+   margin-top:50px;
+   font-size:20px;
+}
+.heading
+{
+    border-top:3px solid red;
+    border-bottom:3px solid red;
+    font-size:30px;
+    color:darkolivegreen;
+    padding:5px;
+    padding-left:35px;
+}
+.innerdiv
+{
+    padding:20px;
+    font-family:Arial, Helvetica, sans-serif;
+    text-align:justify;
+}
+.nanny
+{
+    /* margin-top:20px; */
+    width:100%;
+    height:280px;
+    /* background-color: antiquewhite; */
+    font-size:20px;
+}
+
+.columns
+{
+    margin:30px;
+}
+.choose
+{
+    font-size:40px;
+    text-align:center;
+    margin:30px 340px;
+    color:darkcyan;
+    border-radius:20px;
+    transition:transform .3s ease-in-out;
+}
+.choose:hover
+{
+    color:cornflowerblue;
+    transform:rotate(3deg);
+}
+.table
+{
+    border-spacing:15px;
+}
+.cell
+{
+        background-color:rgb(100, 148, 237,0.7);
+        height:200px;
+        border-radius:20px;
+        width:33%;
+        padding:0;
+}
+.cell div:first-child
+{
+  font-size:20px;
+  font-weight:bold;
+  margin-bottom:20px;
+  margin-left:20px;
+  color:darkolivegreen
+}
+.cell div:last-child
+{
+    text-align:auto;
+    margin-left:20px;
+    margin-right:10px;
+    color:darkmagenta;
+}
+.cell:hover
+{
+    transform:rotate(2deg);
+    box-shadow:15px 15px 15px cornflowerblue;
+}
+hr
+{
+    height:2px;
+    border-width:0;
+    color:gray;
+    background-color:gray;
+    text-align:left;
+    width:20%;
+    margin-left:0px;
+}
+
+
+  

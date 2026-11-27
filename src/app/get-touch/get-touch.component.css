@@ -1,0 +1,27 @@
+div
+{
+    font-size:30px;
+    color:indianred;
+    margin-top:100px;
+    margin-left:160px; 
+}
+
+button
+{
+    margin-top:100px;
+    margin-left:450px;
+    margin-bottom:100px;
+    font-size:20px;
+}
+button a
+{
+    color:brown;
+    text-decoration: none;
+    display: block;
+}
+
+button:hover
+{
+    background-color: antiquewhite;
+    color: chocolate;
+}

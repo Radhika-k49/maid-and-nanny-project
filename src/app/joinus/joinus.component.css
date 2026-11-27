@@ -1,0 +1,60 @@
+.div1
+{
+    font-size:25px;
+    color:indianred;
+    margin:70px 0 50px 150px;
+}
+
+.div2
+{
+    background-color:antiquewhite;
+    height:530px;
+    width:500px;
+    border-radius:20px;
+    font-size:20px;
+    margin-top:80px;
+    margin-left:280px;
+}
+label
+{
+    display:block;
+    position:relative;
+    left:50px;
+    top:35px;
+    color:brown
+}
+input,select
+{
+    display:block;
+    width:350px;
+    height:20px;
+    position:relative;
+    left:50px;
+    top:35px;
+    margin:10px 0px;
+}
+
+select
+{
+    height:30px;
+}
+
+button
+{
+    margin-top:70px;
+    margin-left:180px;
+    font-size:20px;
+    padding: 0 30px;
+}
+button a
+{
+    color:brown;
+    text-decoration: none;
+    display: block;
+}
+
+button:hover
+{
+    background-color: antiquewhite;
+    color: chocolate;
+}
