@@ -4,28 +4,31 @@
 </div>
 
 <div class="div2">
- <form>
+ <form (ngSubmit)="onSubmit()">
     <label for="name">Name*:</label>
-    <input type="text" id="name" name="ename" placeholder="eg Neha" required/>
+    <input type="text" id="name" name="ename" placeholder="eg Neha" [(ngModel)]="name" required/>
      <label for="age">Age*:</label>
-    <input type="text" id="age" name="eage" placeholder="eg 25" required/> 
+    <input type="text" id="age" name="eage" placeholder="eg 25" [(ngModel)]="age" required/> 
      <label for="gender">Gender*:</label>
-    <input type="text" id="gender" name="egender" placeholder="Male/Female/Other"/>
+     <select  id="gender" name="egender" placeholder="Male/Female/Other" [(ngModel)]="gender" required>
+        <option value="female">Female</option>
+        <option value="male">Male</option>
+        <option value="other">Other</option>
+     </select>
     <label for="city">City*:</label>
-    <!-- <input type="text" id="city" name="ecity" placeholder="eg Delhi" required/> -->
-     <select id="city" name="ecity" required>
+     <select id="city" name="ecity" [(ngModel)]="city" required>
         <option value="delhi">Delhi</option>
         <option value="noida">Noida</option>
         <option value="gurugram">Gurugram</option>
      </select>
     <label for="service">Service Offered*:</label>
-     <select id="service" name="eservice" required>
+     <select id="service" name="eservice" [(ngModel)]="offeredService" required>
         <option value="maid">Maid eg. cook,cleaner etc.</option>
         <option value="nanny">Nanny and Babysitter</option>
      </select>
      <label for="phone">Phone No.*:</label>
-    <input type="text" id="phone" name="ephone" placeholder="eg 9876543210" required/>
+    <input type="text" id="phone" name="ephone" placeholder="eg 9876543210" [(ngModel)]="phone" required/>
 
-    <button type="submit" value="submit"><a routerLink="/get-touch">Apply</a></button>
+    <button type="submit">Apply</button>
 </form>
 </div>

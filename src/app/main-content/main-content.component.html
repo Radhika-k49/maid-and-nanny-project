@@ -3,29 +3,28 @@
     <td>
 <div class="div1">
    <a name="bookus">
-     <form>
+     <form (ngSubmit)="onSubmit()">
     <label for="name">Name*:</label>
-    <input type="text" id="name" name="cname" required/>
+    <input type="text" id="name" name="cname" placeholder="eg. Neha" [(ngModel)]="name" required/>
     <label for="city">City*:</label>
-    <!-- <input type="text" id="city" name="ccity" required/> -->
-      <select id="city" name="ccity" required>
+      <select id="city" name="ccity" [(ngModel)]="city" required>
         <option value="maid">Delhi</option>
         <option value="nanny">Noida</option>
         <option value="gurugram">Gurugram</option>
      </select>
     <label for="service">Required Service*:</label>
-      <select id="service" name="cservice" required>
+      <select id="service" name="cservice" [(ngModel)]="requiredService" required>
         <option value="maid">Maid eg. cook,cleaner etc.</option>
         <option value="nanny">Nanny and Babysitter</option>
      </select>
     <label for="timing">Work Timing*:</label>
-      <select id="timing" name="ctiming" required>
+      <select id="timing" name="ctiming" [(ngModel)]="timing" required>
         <option value="full-time">Full-Time</option>
         <option value="part-time">Part-Time</option>
      </select>
     <label for="phone">Phone No.*:</label>
-    <input type="text" id="phone" name="cphone" placeholder="eg.9876543210" required/>
-    <button type="submit" value="submit"><a routerLink="/get-touch">Book Us</a></button>
+    <input type="text" id="phone" name="cphone" placeholder="eg.9876543210" [(ngModel)]="phone" required/>
+    <button type="submit">Book Us</button>
 </form>
 </a>
 </div>

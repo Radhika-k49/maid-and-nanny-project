@@ -38,14 +38,9 @@ button
     width:120px;
     height:30px;
     font-size:20px;
-}
-
-button a
-{
-    display: block;
-    text-decoration: none;
     color:brown;
 }
+
 button:hover
 {
     background-color:bisque;
